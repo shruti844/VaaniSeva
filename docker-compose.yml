@@ -1,0 +1,8 @@
+
+services:
+  vaani-seva:
+    build: .
+    container_name: vaani-seva
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

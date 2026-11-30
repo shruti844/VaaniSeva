@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+pydantic
+requests
+pandas
+gTTS
+SpeechRecognition
+openai-whisper
